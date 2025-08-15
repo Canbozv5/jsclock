@@ -1,9 +1,3 @@
-Harika\! Bu HTML, CSS ve JavaScript kodları, Kodluyoruz'un JavaScript bölümündeki bir ödev projesi olan **kişiselleştirilmiş bir dijital saat uygulaması** oluşturuyor gibi görünüyor.
-
-Daha önceki isteklerine uygun olarak, bu projen için de kapsamlı bir README.md taslağı hazırladım:
-
----
-
 # Dijital Saat Uygulaması (Kodluyoruz Javascript Ödevi) ⏰
 
 Bu proje, JavaScript kullanarak geliştirilmiş basit ama işlevsel bir dijital saat uygulamasıdır. Kullanıcıdan alınan adı soyadı ekranda gösterirken, anlık saat, dakika, saniye ve gün bilgisi gerçek zamanlı olarak güncellenir. HTML ve CSS ile Bootstrap kütüphanesi kullanılarak tasarlanmıştır.
